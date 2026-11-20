@@ -2,7 +2,7 @@
 
 Product launch videos and other product films made with coding agents such as Claude Code, picked by [omnigami](https://omnigami.ai). Each one links to its creator's post, to a page on omnigami.ai where it plays, and, where there is one, to the skill that teaches your agent to make one like it.
 
-21 films · updated 6 November 2026 · the full gallery, with filters, is at [omnigami.ai/gallery](https://omnigami.ai/gallery)
+41 films · updated 20 November 2026 · the full gallery, with filters, is at [omnigami.ai/gallery](https://omnigami.ai/gallery)
 
 - [November 2026](#november-2026)
 - [October 2026](#october-2026)
@@ -10,13 +10,188 @@ Product launch videos and other product films made with coding agents such as Cl
 
 ## November 2026
 
+### [Lumaki L-1 lens concept launch film](https://omnigami.ai/gallery/lumaki-l-1-lens-concept-launch-film)
+
+<a href="https://omnigami.ai/gallery/lumaki-l-1-lens-concept-launch-film"><img src="https://media.omnigami.ai/g/2123621232751034804.jpg" width="360" alt="Lumaki L-1 lens concept launch film"></a>
+
+Design-tool views lead into an exploded lens assembly. Blue and pink technical graphics, rotating mechanical details, and large specifications frame the product.
+
+Video by [@MIAaaa981028](https://x.com/MIAaaa981028/status/2123621232751034804) · 30 s · 9:16
+
+### [Afterglow desktop themes product reel](https://omnigami.ai/gallery/afterglow-desktop-themes-product-reel)
+
+<a href="https://omnigami.ai/gallery/afterglow-desktop-themes-product-reel"><img src="https://media.omnigami.ai/g/2123479448829694410.jpg" width="360" alt="Afterglow desktop themes product reel"></a>
+
+A sequence of themed chat windows changes backgrounds, borders, and decorative overlays. A tilted wall of screens gathers before an installation card and theme strip.
+
+Video by [@0xMovez](https://x.com/0xMovez/status/2123479448829694410) · 27 s · 16:9  
+Make one like it: [Product reel](https://omnigami.ai/skills/product-reel)
+
+### [Focus Blocks notch timer product film](https://omnigami.ai/gallery/focus-blocks-notch-timer-product-film)
+
+<a href="https://omnigami.ai/gallery/focus-blocks-notch-timer-product-film"><img src="https://media.omnigami.ai/g/2123384306706104425.jpg" width="360" alt="Focus Blocks notch timer product film"></a>
+
+A small mascot settles into a laptop notch and opens a focus timer. Captions follow the countdown, break reminder, and completion state before an app-icon ending.
+
+Video by [@piyushh\_agarwal](https://x.com/piyushh_agarwal/status/2123384306706104425) · 32 s · 16:9  
+Make one like it: [UI morph](https://omnigami.ai/skills/ui-morph)
+
+### [Dodo Payments concept service film](https://omnigami.ai/gallery/dodo-payments-concept-service-film)
+
+<a href="https://omnigami.ai/gallery/dodo-payments-concept-service-film"><img src="https://media.omnigami.ai/g/2123445103616205036.jpg" width="360" alt="Dodo Payments concept service film"></a>
+
+Paperwork and checkout cards cross pale green fields. Payment options, a dotted map, code, and a fee card lead to the closing service lockup.
+
+Video by [@Adamm\_2158](https://x.com/Adamm_2158/status/2123445103616205036) · 51 s · 16:9  
+Make one like it: [Product film](https://omnigami.ai/skills/product-film)
+
+### [Grip screen recorder launch film](https://omnigami.ai/gallery/grip-screen-recorder-launch-film)
+
+<a href="https://omnigami.ai/gallery/grip-screen-recorder-launch-film"><img src="https://media.omnigami.ai/g/2123204785058853023.jpg" width="360" alt="Grip screen recorder launch film"></a>
+
+Shortcut keys open into enlarged recording details and transcript captions. Tilted screen tiles gather before the closing app icon and download address.
+
+Video by [@simeoguid](https://x.com/simeoguid/status/2123204785058853023) · 24 s · 16:9 · prompt on [its page](https://omnigami.ai/gallery/grip-screen-recorder-launch-film)  
+Make one like it: [Product film](https://omnigami.ai/skills/product-film)
+
+### [Half-Baked desktop notes product film](https://omnigami.ai/gallery/half-baked-desktop-notes-product-film)
+
+<a href="https://omnigami.ai/gallery/half-baked-desktop-notes-product-film"><img src="https://media.omnigami.ai/g/2122823031315939370.jpg" width="360" alt="Half-Baked desktop notes product film"></a>
+
+Cream desktop cards show an idea becoming a checklist and notes. Typed entries, pixel illustrations, and a comparison panel lead to the closing product statement.
+
+Video by [@YiminHuang33](https://x.com/YiminHuang33/status/2122823031315939370) · 69 s · 16:9 · prompt on [its page](https://omnigami.ai/gallery/half-baked-desktop-notes-product-film)  
+Make one like it: [Product film](https://omnigami.ai/skills/product-film)
+
+### [Finalo file versioning concept product ad](https://omnigami.ai/gallery/finalo-file-versioning-concept-product-ad)
+
+<a href="https://omnigami.ai/gallery/finalo-file-versioning-concept-product-ad"><img src="https://media.omnigami.ai/g/2122651133881802939.jpg" width="360" alt="Finalo file versioning concept product ad"></a>
+
+Scattered file copies collapse into one versioned design card. A highlighted timeline restores an earlier layout before a short product statement and maker address.
+
+Video by [@DrillUpDE](https://x.com/DrillUpDE/status/2122651133881802939) · 15 s · 16:9  
+Make one like it: [UI morph](https://omnigami.ai/skills/ui-morph)
+
+### [Plurai agent testing concept product film](https://omnigami.ai/gallery/plurai-agent-testing-concept-product-film)
+
+<a href="https://omnigami.ai/gallery/plurai-agent-testing-concept-product-film"><img src="https://media.omnigami.ai/g/2122599819663511680.jpg" width="360" alt="Plurai agent testing concept product film"></a>
+
+Agent nodes, evaluation grids, and prompt code float against a cloudy blue scene. A cost comparison leads to the closing product wordmark.
+
+Video by [@SwatanshuD](https://x.com/SwatanshuD/status/2122599819663511680) · 80 s · 16:9  
+Make one like it: [Assistant film](https://omnigami.ai/skills/assistant-film)
+
+### [BEANS coffee subscription concept ad](https://omnigami.ai/gallery/beans-coffee-subscription-concept-ad)
+
+<a href="https://omnigami.ai/gallery/beans-coffee-subscription-concept-ad"><img src="https://media.omnigami.ai/g/2122163779471569261.jpg" width="360" alt="BEANS coffee subscription concept ad"></a>
+
+Coffee beans cross large lettering and a flavor wheel, followed by roasting labels and a pouring brewer. A calendar and closing name tie the sequence to a monthly subscription.
+
+Video by [@Toarukanshiin](https://x.com/Toarukanshiin/status/2122163779471569261) · 15 s · 16:9
+
+### [SmartX Owl Cards release teaser](https://omnigami.ai/gallery/smartx-owl-cards-release-teaser)
+
+<a href="https://omnigami.ai/gallery/smartx-owl-cards-release-teaser"><img src="https://media.omnigami.ai/g/2122193546543525950.jpg" width="360" alt="SmartX Owl Cards release teaser"></a>
+
+An owl close-up leads into a personalized collectible card. Large statements introduce early access and a coming release, with a small section timeline beneath the film.
+
+Video by [@Phavorism](https://x.com/Phavorism/status/2122193546543525950) · 27 s · 4:3  
+Make one like it: [What’s new](https://omnigami.ai/skills/whats-new)
+
+### [Skippa meeting assistant concept ad](https://omnigami.ai/gallery/skippa-meeting-assistant-concept-ad)
+
+<a href="https://omnigami.ai/gallery/skippa-meeting-assistant-concept-ad"><img src="https://media.omnigami.ai/g/2122015943832350784.jpg" width="360" alt="Skippa meeting assistant concept ad"></a>
+
+Pink statements turn a meeting into an email summary. A participant grid, a short reading timer, and an assistant recording card lead to the product name.
+
+Video by [@DrillUpDE](https://x.com/DrillUpDE/status/2122015943832350784) · 17 s · 16:9  
+Make one like it: [Statement film](https://omnigami.ai/skills/statement-film)
+
+### [Web development service promo](https://omnigami.ai/gallery/web-development-service-promo)
+
+<a href="https://omnigami.ai/gallery/web-development-service-promo"><img src="https://media.omnigami.ai/g/2121612365607407874.jpg" width="360" alt="Web development service promo"></a>
+
+Site examples for stores, business pages, and web apps sit over dark footage with large captions. The creator’s name and a contact invitation close the tall film.
+
+Video by [@ayyoweb3](https://x.com/ayyoweb3/status/2121612365607407874) · 20 s · 9:16
+
+### [Retrium OS web desktop product film](https://omnigami.ai/gallery/retrium-os-web-desktop-product-film)
+
+<a href="https://omnigami.ai/gallery/retrium-os-web-desktop-product-film"><img src="https://media.omnigami.ai/g/2121497375034511718.jpg" width="360" alt="Retrium OS web desktop product film"></a>
+
+Curved desktop views and close interface crops introduce a browser-based desktop. App icons, a guestbook, a journal, and terminal windows lead to an address card.
+
+Video by [@JustPratiyush](https://x.com/JustPratiyush/status/2121497375034511718) · 97 s · 16:9  
+Make one like it: [Product film](https://omnigami.ai/skills/product-film)
+
+### [Motionkit animation plugin launch film](https://omnigami.ai/gallery/motionkit-animation-plugin-launch-film)
+
+<a href="https://omnigami.ai/gallery/motionkit-animation-plugin-launch-film"><img src="https://media.omnigami.ai/g/2121333061937926316.jpg" width="360" alt="Motionkit animation plugin launch film"></a>
+
+Terminal installation and a typed request lead into code, a grid of animation samples, and an audio waveform. The product name ends above its installation command.
+
+Video by [@SaidevDhal](https://x.com/SaidevDhal/status/2121333061937926316) · 30 s · 16:9  
+Make one like it: [Terminal film](https://omnigami.ai/skills/terminal-film)
+
+### [KILN phone concept launch film](https://omnigami.ai/gallery/kiln-phone-concept-launch-film)
+
+<a href="https://omnigami.ai/gallery/kiln-phone-concept-launch-film"><img src="https://media.omnigami.ai/g/2121282247450095922.jpg" width="360" alt="KILN phone concept launch film"></a>
+
+A black phone rotates across orange fields and oversized type. Camera close-ups alternate with an assistant request and an assembled booking screen before the final device lockup.
+
+Video by [@pradeepXkapoor](https://x.com/pradeepXkapoor/status/2121282247450095922) · 51 s · 16:9 · prompt on [its page](https://omnigami.ai/gallery/kiln-phone-concept-launch-film)  
+Make one like it: [Device film](https://omnigami.ai/skills/device-film)
+
+### [Stewdio animation editor promo](https://omnigami.ai/gallery/stewdio-animation-editor-promo)
+
+<a href="https://omnigami.ai/gallery/stewdio-animation-editor-promo"><img src="https://media.omnigami.ai/g/2120939694984675409.jpg" width="360" alt="Stewdio animation editor promo"></a>
+
+Fruit, colored lines, and abstract forms give way to a route diagram and an animation curve editor. The sequence closes with the editor’s name.
+
+Video by [@blak3shao](https://x.com/blak3shao/status/2120939694984675409) · 51 s · 16:9
+
+### [Goodlabs blood test service film](https://omnigami.ai/gallery/goodlabs-blood-test-service-film)
+
+<a href="https://omnigami.ai/gallery/goodlabs-blood-test-service-film"><img src="https://media.omnigami.ai/g/2119962720690737645.jpg" width="360" alt="Goodlabs blood test service film"></a>
+
+Large serif statements accompany booking, test results, a chat assistant, and follow-up recommendations. A trend chart and family-sharing panel lead to the closing logo.
+
+Video by [@grant\_brewster](https://x.com/grant_brewster/status/2119962720690737645) · 60 s · 16:9  
+Make one like it: [Statement film](https://omnigami.ai/skills/statement-film)
+
+### [TICK concept watch product film](https://omnigami.ai/gallery/tick-concept-watch-product-film)
+
+<a href="https://omnigami.ai/gallery/tick-concept-watch-product-film"><img src="https://media.omnigami.ai/g/2119898654609920095.jpg" width="360" alt="TICK concept watch product film"></a>
+
+Watch close-ups open into separated parts, then pair the dial with heart-rate, notification, and running graphics. Red and blue shapes sit on a textured cream background.
+
+Video by [@Toarukanshiin](https://x.com/Toarukanshiin/status/2119898654609920095) · 20 s · 16:9
+
+### [Glaze recording app concept film](https://omnigami.ai/gallery/glaze-recording-app-concept-film)
+
+<a href="https://omnigami.ai/gallery/glaze-recording-app-concept-film"><img src="https://media.omnigami.ai/g/2119651130963537996.jpg" width="360" alt="Glaze recording app concept film"></a>
+
+A camera moves from a laptop in a wood-paneled room to the recording editor and a phone app. Small captions explain capture, zoom, and export before the closing name.
+
+Video by [@rileybrown](https://x.com/rileybrown/status/2119651130963537996) · 37 s · 16:9 · prompt on [its page](https://omnigami.ai/gallery/glaze-recording-app-concept-film)  
+Make one like it: [Device film](https://omnigami.ai/skills/device-film)
+
+### [Intercept Suite protocol inspection film](https://omnigami.ai/gallery/intercept-suite-protocol-inspection-film)
+
+<a href="https://omnigami.ai/gallery/intercept-suite-protocol-inspection-film"><img src="https://media.omnigami.ai/g/2119484891654197248.jpg" width="360" alt="Intercept Suite protocol inspection film"></a>
+
+Close views of traffic tables alternate with large headlines about decoding, interception, replay, and Python extensions. Cream and yellow type punctuate the dark application screens.
+
+Video by [@Ano\_F\_](https://x.com/Ano_F_/status/2119484891654197248) · 28 s · 16:9  
+Make one like it: [Headline film](https://omnigami.ai/skills/headline-film)
+
 ### [Claude Manager desktop app launch film](https://omnigami.ai/gallery/claude-manager-desktop-app-launch-film)
 
 <a href="https://omnigami.ai/gallery/claude-manager-desktop-app-launch-film"><img src="https://media.omnigami.ai/g/2118579522216055007.jpg" width="360" alt="Claude Manager desktop app launch film"></a>
 
 Session windows assemble around large captions and orange highlights. A project list, terminal actions and usage bars lead to the download and repository card.
 
-Video by [@kasuncfdo](https://x.com/kasuncfdo/status/2118579522216055007) · 52 s · 16:9  
+Video by @kasuncfdo (post since deleted) · 52 s · 16:9  
 Make one like it: [Statement film](https://omnigami.ai/skills/statement-film)
 
 ### [Raea rendering engine launch film](https://omnigami.ai/gallery/raea-rendering-engine-launch-film)
