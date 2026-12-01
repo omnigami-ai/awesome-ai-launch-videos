@@ -2,7 +2,7 @@
 
 Product launch videos and other product films made with coding agents such as Claude Code, picked by [omnigami](https://omnigami.ai). Each one links to its creator's post, to a page on omnigami.ai where it plays, and, where there is one, to the skill that teaches your agent to make one like it.
 
-41 films · updated 20 November 2026 · the full gallery, with filters, is at [omnigami.ai/gallery](https://omnigami.ai/gallery)
+41 films · updated 1 December 2026 · the full gallery, with filters, is at [omnigami.ai/gallery](https://omnigami.ai/gallery)
 
 - [November 2026](#november-2026)
 - [October 2026](#october-2026)
@@ -16,7 +16,8 @@ Product launch videos and other product films made with coding agents such as Cl
 
 Design-tool views lead into an exploded lens assembly. Blue and pink technical graphics, rotating mechanical details, and large specifications frame the product.
 
-Video by [@MIAaaa981028](https://x.com/MIAaaa981028/status/2123621232751034804) · 30 s · 9:16
+Video by [@MIAaaa981028](https://x.com/MIAaaa981028/status/2123621232751034804) · 30 s · 9:16  
+Make one like it: [Exploded view film](https://omnigami.ai/skills/exploded-view-film)
 
 ### [Afterglow desktop themes product reel](https://omnigami.ai/gallery/afterglow-desktop-themes-product-reel)
 
@@ -165,7 +166,8 @@ Make one like it: [Statement film](https://omnigami.ai/skills/statement-film)
 
 Watch close-ups open into separated parts, then pair the dial with heart-rate, notification, and running graphics. Red and blue shapes sit on a textured cream background.
 
-Video by [@Toarukanshiin](https://x.com/Toarukanshiin/status/2119898654609920095) · 20 s · 16:9
+Video by [@Toarukanshiin](https://x.com/Toarukanshiin/status/2119898654609920095) · 20 s · 16:9  
+Make one like it: [Exploded view film](https://omnigami.ai/skills/exploded-view-film)
 
 ### [Glaze recording app concept film](https://omnigami.ai/gallery/glaze-recording-app-concept-film)
 
@@ -224,7 +226,7 @@ Make one like it: [Product film](https://omnigami.ai/skills/product-film)
 
 <a href="https://omnigami.ai/gallery/raylight-agent-editing-launch-film"><img src="https://media.omnigami.ai/g/2117633747973558636.jpg" width="360" alt="Raylight agent editing launch film"></a>
 
-Blue-lit phone and app panels lead into a coloured editing timeline and template gallery. Short captions introduce shared agent editing before a closing brand mark.
+Blue-lit phone and app panels lead into a colored editing timeline and template gallery. Short captions introduce shared agent editing before a closing brand mark.
 
 Video by [@raylightapp](https://x.com/raylightapp/status/2117633747973558636) · 45 s · 16:9  
 Make one like it: [Device film](https://omnigami.ai/skills/device-film)
@@ -288,7 +290,7 @@ Make one like it: [What’s new](https://omnigami.ai/skills/whats-new)
 
 <a href="https://omnigami.ai/gallery/jam-desktop-recording-feature-film"><img src="https://media.omnigami.ai/g/2115385772920406028.jpg" width="360" alt="Jam desktop recording feature film"></a>
 
-A cursor selects apps and starts a window recording against coloured desktop scenes. Close views lead through a copied recording link and terminal debugging to a short address card.
+A cursor selects apps and starts a window recording against colored desktop scenes. Close views lead through a copied recording link and terminal debugging to a short address card.
 
 Video by [@kippe07](https://x.com/kippe07/status/2115385772920406028) · 43 s · 16:9  
 Make one like it: [Product film](https://omnigami.ai/skills/product-film)
@@ -359,7 +361,8 @@ Make one like it: [Unfold](https://omnigami.ai/skills/unfold)
 
 A launch film for an AI that argues refunds and claims: struck-out refusals, a hold timer, a letter citing a clause, then the logo and app link.
 
-Video by [@LexnLin](https://x.com/LexnLin/status/2110013871532490973) · 40 s · 16:9
+Video by [@LexnLin](https://x.com/LexnLin/status/2110013871532490973) · 40 s · 16:9  
+Make one like it: [Statement film](https://omnigami.ai/skills/statement-film)
 
 ## September 2026
 
@@ -369,7 +372,8 @@ Video by [@LexnLin](https://x.com/LexnLin/status/2110013871532490973) · 40 s ·
 
 A light launch film for Shipper, an AI app builder: kinetic type, a typed prompt, an app list and salary figures, ending on the logo and a prompt box.
 
-Video by [@chhddavid](https://x.com/chhddavid/status/2102666619029999989) · 50 s · 16:9
+Video by [@chhddavid](https://x.com/chhddavid/status/2102666619029999989) · 50 s · 16:9  
+Make one like it: [Statement film](https://omnigami.ai/skills/statement-film)
 
 ## How films get in
 
