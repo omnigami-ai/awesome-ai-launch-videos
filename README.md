@@ -2,13 +2,99 @@
 
 Product launch videos and other product films made with coding agents such as Claude Code, picked by [omnigami](https://omnigami.ai). Each one links to its creator's post, to a page on omnigami.ai where it plays, and, where there is one, to the skill that teaches your agent to make one like it.
 
-41 films · updated 1 December 2026 · the full gallery, with filters, is at [omnigami.ai/gallery](https://omnigami.ai/gallery)
+51 films · updated 1 December 2026 · the full gallery, with filters, is at [omnigami.ai/gallery](https://omnigami.ai/gallery)
 
 - [November 2026](#november-2026)
 - [October 2026](#october-2026)
 - [September 2026](#september-2026)
 
 ## November 2026
+
+### [Venmo bill splitting unofficial brand ad](https://omnigami.ai/gallery/venmo-bill-splitting-unofficial-brand-ad)
+
+<a href="https://omnigami.ai/gallery/venmo-bill-splitting-unofficial-brand-ad"><img src="https://media.omnigami.ai/g/2127432595998904636.jpg" width="360" alt="Venmo bill splitting unofficial brand ad"></a>
+
+Blue type and split amounts lead into photo strips, payment cards and the Venmo wordmark. The poster's relationship to the brand is unverified.
+
+Video by [@Varcyyyy](https://x.com/Varcyyyy/status/2127432595998904636) · 11 s · 16:9
+
+### [Prospecting assistant product film](https://omnigami.ai/gallery/prospecting-assistant-product-film)
+
+<a href="https://omnigami.ai/gallery/prospecting-assistant-product-film"><img src="https://media.omnigami.ai/g/2126582692187672777.jpg" width="360" alt="Prospecting assistant product film"></a>
+
+Colored strands connect calendar panels, campaign lists and LinkedIn or WhatsApp conversations beside French workflow captions.
+
+Video by [@mo\_alani\_yes](https://x.com/mo_alani_yes/status/2126582692187672777) · 72 s · 16:9  
+Make one like it: [Assistant film](https://omnigami.ai/skills/assistant-film)
+
+### [V2 agent video versioning launch film](https://omnigami.ai/gallery/v2-agent-video-versioning-launch-film)
+
+<a href="https://omnigami.ai/gallery/v2-agent-video-versioning-launch-film"><img src="https://media.omnigami.ai/g/2126431351914233943.jpg" width="360" alt="V2 agent video versioning launch film"></a>
+
+A prompt, saved versions and timestamp comments alternate with short type cards, finishing on a wall of video examples.
+
+Video by [@rileybrown](https://x.com/rileybrown/status/2126431351914233943) · 203 s · 16:9  
+Make one like it: [Product film](https://omnigami.ai/skills/product-film)
+
+### [AgentChain agent marketplace launch film](https://omnigami.ai/gallery/agentchain-agent-marketplace-launch-film)
+
+<a href="https://omnigami.ai/gallery/agentchain-agent-marketplace-launch-film"><img src="https://media.omnigami.ai/g/2126392575808373243.jpg" width="360" alt="AgentChain agent marketplace launch film"></a>
+
+Orange particles and headings move into messaging and earnings panels, intercut with desktop and phone scenes before the website.
+
+Video by [@0xNitz](https://x.com/0xNitz/status/2126392575808373243) · 45 s · 16:9  
+Make one like it: [Product film](https://omnigami.ai/skills/product-film)
+
+### [Leadseek prospecting product film](https://omnigami.ai/gallery/leadseek-prospecting-product-film)
+
+<a href="https://omnigami.ai/gallery/leadseek-prospecting-product-film"><img src="https://media.omnigami.ai/g/2126416258476515421.jpg" width="360" alt="Leadseek prospecting product film"></a>
+
+A search leads through scored business profiles, contact details and an outreach message, with large headings and a closing URL.
+
+Video by [@RobzLegz](https://x.com/RobzLegz/status/2126416258476515421) · 22 s · 16:9  
+Make one like it: [Journey film](https://omnigami.ai/skills/journey-film)
+
+### [Desktop companion device concept film](https://omnigami.ai/gallery/desktop-companion-device-concept-film)
+
+<a href="https://omnigami.ai/gallery/desktop-companion-device-concept-film"><img src="https://media.omnigami.ai/g/2126420775070523478.jpg" width="360" alt="Desktop companion device concept film"></a>
+
+An orange desktop character moves from design views into rendered product shots with an animated face and a project URL.
+
+Video by [@sebavizzo](https://x.com/sebavizzo/status/2126420775070523478) · 16 s · 16:9
+
+### [Motion Reels Blueprint style release film](https://omnigami.ai/gallery/motion-reels-blueprint-style-release-film)
+
+<a href="https://omnigami.ai/gallery/motion-reels-blueprint-style-release-film"><img src="https://media.omnigami.ai/g/2125922931687510340.jpg" width="360" alt="Motion Reels Blueprint style release film"></a>
+
+Blueprint lines trace a phone, a flight route and a robot arm between product labels, price information and the maker's website.
+
+Video by [@ABerryman67346](https://x.com/ABerryman67346/status/2125922931687510340) · 20 s · 9:16
+
+### [Edge electric shaver concept product film](https://omnigami.ai/gallery/edge-electric-shaver-concept-product-film)
+
+<a href="https://omnigami.ai/gallery/edge-electric-shaver-concept-product-film"><img src="https://media.omnigami.ai/g/2125361437883371686.jpg" width="360" alt="Edge electric shaver concept product film"></a>
+
+A line drawing becomes a metallic shaver, then close head views and separated components lead into the product wordmark.
+
+Video by [@Toarukanshiin](https://x.com/Toarukanshiin/status/2125361437883371686) · 20 s · 16:9  
+Make one like it: [Exploded view film](https://omnigami.ai/skills/exploded-view-film)
+
+### [Night stargazing tour concept ad](https://omnigami.ai/gallery/night-stargazing-tour-concept-ad)
+
+<a href="https://omnigami.ai/gallery/night-stargazing-tour-concept-ad"><img src="https://media.omnigami.ai/g/2124440781641695387.jpg" width="360" alt="Night stargazing tour concept ad"></a>
+
+A miniature city gives way to a night forest, a telescope and a hot drink before particles form the fictional tour name.
+
+Video by [@Toarukanshiin](https://x.com/Toarukanshiin/status/2124440781641695387) · 25 s · 16:9
+
+### [DRBILLS Pay payment app product film](https://omnigami.ai/gallery/drbills-pay-payment-app-product-film)
+
+<a href="https://omnigami.ai/gallery/drbills-pay-payment-app-product-film"><img src="https://media.omnigami.ai/g/2124142792977093019.jpg" width="360" alt="DRBILLS Pay payment app product film"></a>
+
+A phone and floating payment confirmations lead through bills and card sales before a progress bar and app lockup.
+
+Video by [@Aygramm\_](https://x.com/Aygramm_/status/2124142792977093019) · 28 s · 16:9  
+Make one like it: [App Store preview](https://omnigami.ai/skills/app-store-preview)
 
 ### [Lumaki L-1 lens concept launch film](https://omnigami.ai/gallery/lumaki-l-1-lens-concept-launch-film)
 
